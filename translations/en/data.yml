@@ -79,6 +79,7 @@
 'education policy area': 'Education policy area'
 'area of law': 'Area of law'
 'type of assistance': 'Type of assistance'
+'physical access to banking services': 'Physical access to banking services'
 'bioclimatic belt': 'Bioclimatic belt'
 'bound': 'Bound'
 'cause of death': 'Cause of death'
@@ -250,6 +251,8 @@
 'other': 'Other'
 'social participation': 'Social participation'
 'participation in working life': 'Participation in working life'
+'b) atms of national payment service providers': 'b) ATMs of national payment service providers'
+'a) branches of payment service providers': 'a) Branches of payment service providers'
 'alpine': 'Alpine'
 'montane': 'Montane'
 'nival': 'Nival'
@@ -668,7 +671,7 @@
 #Z_01031_3
 'rate of minimum social security benefits': 'Rate of minimum social security benefits'
 #Z_01051_1
-'mortality due to exposure to forces of nature': 'Mortality due to exposure to forces of nature'
+'mortality attributed to exposure to forces of nature': 'Mortality attributed to exposure to forces of nature'
 #Z_01061_1
 'commitments and gross disbursements of official development assistance for poverty reduction': 'Commitments and gross disbursements of Official Development Assistance for poverty reduction'
 #Z_01062_1
@@ -730,7 +733,7 @@
 #Z_03041_1
 'mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease': 'Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease'
 #Z_03042_1
-'mortality due to suicide': 'Mortality due to suicide'
+'mortality attributed to suicide': 'Mortality attributed to suicide'
 #Z_03051_1
 'inpatient treatment of substance use disorders': 'Inpatient treatment of substance use disorders'
 #Z_03051_2
@@ -740,7 +743,7 @@
 #Z_03061_2
 'mortality due to road traffic accidents': 'Mortality due to road traffic accidents'
 #Z_03072_1
-'births of young women': 'Births of young women'
+'births to adolescents': 'Births to adolescents'
 #Z_03082_1
 'gkv-households with large expenditures on health in relation to total household expenditure': 'GKV-households with large expenditures on health in relation to total household expenditure'
 #Z_03091_1
@@ -814,11 +817,11 @@
 #Z_05041_1
 'time spent on unpaid domestic and care work': 'Time spent on unpaid domestic and care work'
 #Z_05051_3
-'women in a) national parliaments': 'Women in a) national parliaments'
+'women in (a) national parliaments': 'Women in (a) national parliaments'
 #Z_05051_4
-'women in b) local governments': 'Women in b) local governments'
+'women in (b) local governments': 'Women in (b) local governments'
 #Z_05051_6
-'women in a) national parliaments and b) local governments': 'Women in a) national parliaments and b) local governments'
+'women in (a) national parliaments and (b) local governments': 'Women in (a) national parliaments and (b) local governments'
 #Z_05052_1
 'women in managerial positions': 'Women in managerial positions'
 #Z_05062_1
@@ -897,6 +900,10 @@
 'neet rates from young people (15 to under 25 years)': 'NEET rates from young people (15 to under 25 years)'
 #Z_08071_1
 'victims of child labour': 'Victims of child labour'
+#Z_08081_1
+'fatal occupational accidents': 'Fatal occupational accidents'
+#Z_08081_2
+'non-fatal occupational accidents': 'Non-fatal occupational accidents'
 #Z_08082_1
 'level of national compliance with labour rights (freedom of association and collective bargaining) based on international labour organization (ilo) textual sources and national legislation': 'Level of national compliance with labour rights (freedom of association and collective bargaining) based on International Labour Organization (ILO) textual sources and national legislation'
 #Z_08091_1
@@ -907,10 +914,8 @@
 'employees': 'Employees'
 #Z_08092_3
 'full-time equivalents': 'Full-time equivalents'
-#Z_08101_1
-'a) branches of payment service providers': 'a) Branches of payment service providers'
-#Z_08101_2
-'b) atms of national payment service providers': 'b) ATMs of national payment service providers'
+#Z_08101_3
+'(a) branches of payment service providers and (b) atms of national payment service providers': '(a) Branches of payment service providers and (b) ATMs of national payment service providers'
 #Z_08102_1
 'accounts at payment service providers': 'Accounts at payment service providers'
 #Z_08111_1
@@ -1042,9 +1047,9 @@
 #Z_12041_5
 '(5) minamata convention': '(5) Minamata Convention'
 #Z_12042_1
-'a) hazardous waste generated per capita': 'a) Hazardous waste generated per capita'
+'(a) hazardous waste generated per capita': '(a) Hazardous waste generated per capita'
 #Z_12042_2
-'b) hazardous waste treated': 'b) Hazardous waste treated'
+'(b) hazardous waste treated': '(b) Hazardous waste treated'
 #Z_12051_1
 'national recycling rate': 'National recycling rate'
 #Z_12051_2
@@ -1072,9 +1077,9 @@
 #Z_14031_1
 'average ph-concentration in the german bight': 'Average pH-concentration in the German Bight'
 #Z_14041_1
-'sustainably managed fish stocks in the north and baltic seas on all msy examined stocks': 'Sustainably managed fish stocks in the North and Baltic Seas on all MSY examined stocks'
+'sustainably managed fish stocks': 'Sustainably managed fish stocks'
 #Z_14041_2
-'msy examined fish stocks in all managed stocks': 'MSY examined fish stocks in all managed stocks'
+'msy examined fish stocks': 'MSY examined fish stocks'
 #Z_14051_1
 'marine key biodiversity areas (kbas) covered by protected areas': 'Marine Key Biodiversity Areas (KBAs) covered by protected areas'
 #Z_14051_3
@@ -1084,7 +1089,7 @@
 #Z_14061_1
 'degree of implementation of international instruments aiming to combat illegal, unreported and unregulated fishing': 'Degree of implementation of international instruments aiming to combat illegal, unreported and unregulated fishing'
 #Z_14071_1
-'sustainable fisheries to gdp': 'Sustainable fisheries to GDP'
+'gross value added of sustainable marine fisheries as a proportion of gdp': 'Gross value added of sustainable marine fisheries as a proportion of GDP'
 #Z_14081_1
 'federal budget on research and development in the field of coastal, ocean and polar science, geoscience': 'Federal budget on research and development in the field of coastal, ocean and polar science, geoscience'
 #Z_14091_1
@@ -1138,9 +1143,9 @@
 #Z_15071_3
 'authorized imports and exports of protected species': 'Authorized imports and exports of protected species'
 #Z_15081_1
-'a) national legislation and policy relevant to ias': 'a) National legislation and policy relevant to IAS'
+'(a) national legislation and policy relevant to ias': '(a) National legislation and policy relevant to IAS'
 #Z_15081_2
-'b) align the nbsap targets with aichi target 9 of the strategic plan for biodiversity': 'b) Align the NBSAP targets with Aichi Target 9 of the Strategic Plan for Biodiversity'
+'(b) align the nbsap targets with aichi target 9 of the strategic plan for biodiversity': '(b) Align the NBSAP targets with Aichi Target 9 of the Strategic Plan for Biodiversity'
 #Z_15091_1
 '(a) national strategies and action plans in accordance with the global biodiversity framework': '(a) National strategies and action plans in accordance with the Global Biodiversity Framework'
 #Z_15091_2
@@ -1149,8 +1154,6 @@
 'victims of intentional homicide': 'Victims of intentional homicide'
 #Z_16012_1
 'conflict-related deaths': 'Conflict-related deaths'
-#Z_16013_1
-'prevalence rate of physical, psychological and sexual violence': 'Prevalence rate of physical, psychological and sexual violence'
 #Z_16014_1
 'feeling of (in)security of the population in its neighbourhood (after dark)': 'Feeling of (in)security of the population in its neighbourhood (after dark)'
 #Z_16014_2
@@ -1161,8 +1164,6 @@
 'children at acute risk of harm with signs of abuse': 'Children at acute risk of harm with signs of abuse'
 #Z_16022_1
 'victims of human trafficking': 'Victims of human trafficking'
-#Z_16031_1
-'reporting rate of physical, psychological and sexual violence': 'Reporting rate of physical, psychological and sexual violence'
 #Z_16032_1
 'unsentenced detainees': 'Unsentenced detainees'
 #Z_16033_1
@@ -1294,6 +1295,21 @@ age of victim: Age of victims
 '+++s': 'estimated data'
 '+++-': 'no figures or magnitude zero'
 '+++X': 'cell blocked for logical reasons'
+'mortality due to exposure to forces of nature': 'Mortality due to exposure to forces of nature'
+'mortality due to suicide': 'Mortality due to suicide'
+'births of young women': 'Births of young women'
+'women in a) national parliaments': 'Women in a) national parliaments'
+'women in b) local governments': 'Women in b) local governments'
+'women in a) national parliaments and b) local governments': 'Women in a) national parliaments and b) local governments'
+'a) hazardous waste generated per capita': 'a) Hazardous waste generated per capita'
+'b) hazardous waste treated': 'b) Hazardous waste treated'
+'sustainably managed fish stocks in the north and baltic seas on all msy examined stocks': 'Sustainably managed fish stocks in the North and Baltic Seas on all MSY examined stocks'
+'msy examined fish stocks in all managed stocks': 'MSY examined fish stocks in all managed stocks'
+'sustainable fisheries to gdp': 'Sustainable fisheries to GDP'
+'a) national legislation and policy relevant to ias': 'a) National legislation and policy relevant to IAS'
+'b) align the nbsap targets with aichi target 9 of the strategic plan for biodiversity': 'b) Align the NBSAP targets with Aichi Target 9 of the Strategic Plan for Biodiversity'
+'prevalence rate of physical, psychological and sexual violence': 'Prevalence rate of physical, psychological and sexual violence'
+'reporting rate of physical, psychological and sexual violence': 'Reporting rate of physical, psychological and sexual violence'
 '(2) contraception and family planning': '(2) Contraception and family planning'
 '(3) comprehensive sexuality education and information': '(3) Comprehensive sexuality education and information'
 'environmental protection and/or resource management sector': 'Environmental protection and/or resource management sector'
@@ -1314,8 +1330,6 @@ age of victim: Age of victims
 'education (isic p)': 'Education (ISIC P)'
 'organically farmed agricultural land': 'Organically farmed agricultural land'
 'population who had the impression that public officials are corruptible during their interactions with public agencies in the previous two years': 'Population who had the impression that public officials are corruptible during their interactions with public agencies in the previous two years'
-'fatal occupational accidents': 'Fatal occupational accidents'
-'non-fatal occupational accidents': 'Non-fatal occupational accidents'
 'länder': 'Länder'
 'type of flow': 'Type of flow'
 'construction industry': 'Construction industry'
