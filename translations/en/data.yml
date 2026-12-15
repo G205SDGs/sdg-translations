@@ -86,9 +86,10 @@
 'availability': 'Availability'
 'completeness of disaggregation': 'Completeness of disaggregation'
 'conversion': 'Conversion'
+'time of day': 'Time of day'
 'outcome of the application process': 'Outcome of the application process'
 'disability status': 'Disability status'
-'migration policy area': 'Migration policy area'
+'migration policy domain': 'Migration policy domain'
 'food chain stage': 'Food chain stage'
 'economic activity': 'Economic activity'
 'ecosystem': 'Ecosystem'
@@ -99,7 +100,7 @@
 'land': 'Land'
 'degree of feelings of insecurity': 'Degree of feelings of insecurity'
 'purpose': 'Purpose'
-'typ of essential service': 'Typ of essential service'
+'functions of government': 'Functions of government'
 'proportion of household expenditures on health': 'Proportion of household expenditures on health'
 'income considered': 'Income considered'
 'sdg indicator': 'SDG indicator'
@@ -144,6 +145,7 @@
 "'time series '": 'Time series'
 'tourism industries': 'Tourism Industries'
 'mode of transport': 'Mode of transport'
+'ratification/accession and national implementation': 'Ratification/accession and national implementation'
 'type of disease': 'Type of disease'
 'form of abuse': 'Form of abuse'
 'type of account': 'Type of account'
@@ -251,8 +253,8 @@
 'other': 'Other'
 'social participation': 'Social participation'
 'participation in working life': 'Participation in working life'
-'b) atms of national payment service providers': 'b) ATMs of national payment service providers'
-'a) branches of payment service providers': 'a) Branches of payment service providers'
+'(b) atms': '(b) ATMs'
+'(a) branches': '(a) Branches'
 'alpine': 'Alpine'
 'montane': 'Montane'
 'nival': 'Nival'
@@ -271,14 +273,16 @@
 'victim of volcanic eruption': 'Victim of volcanic eruption'
 'no': 'No'
 'yes': 'Yes'
-'protection of biodiversity and landscape (cofog 5.4)': 'Protection of biodiversity and landscape (COFOG 5.4)'
-'cultural services (cofog 8.2)': 'Cultural services (COFOG 8.2)'
+'protection of biodiversity and landscape': 'Protection of biodiversity and landscape'
+'cultural services': 'Cultural services'
 'commitments': 'Commitments'
 'fully disaggregated': 'Fully disaggregated'
 'not disaggregated': 'Not disaggregated'
 'partially disaggregated': 'Partially disaggregated'
 'by un factors': 'By UN factors'
 'by national factors': 'By national factors'
+'during the day': 'During the day'
+'after dark': 'After dark'
 'admissible applications': 'Admissible applications'
 'rejected applications': 'Rejected applications'
 'mobility impaired people': 'Mobility impaired people'
@@ -352,10 +356,11 @@
 'biodiversity': 'Biodiversity'
 'forestry sector': 'Forestry sector'
 'education': 'Education'
-'health': 'Health'
-'social protection': 'Social protection'
+'health service': 'Health service'
+'social security': 'Social security'
 'greater 10 %': 'Greater 10 %'
 'greater 25 %': 'Greater 25 %'
+'implementation': 'Implementation'
 'equivalised disposable income (net income including social transfers)': 'Equivalised disposable income (net income including social transfers)'
 'equivalised market income (gross income without social transfers)': 'Equivalised market income (gross income without social transfers)'
 '4.2.2 (5 years)': '4.2.2 (5 years)'
@@ -424,6 +429,7 @@
 'minimum requirement level ii': 'Minimum requirement level II'
 'annual values': 'Annual values'
 'moving four-year average': 'Moving four-year average'
+'ratification and accession': 'Ratification and accession'
 'commercial company': 'Commercial company'
 'gene bank': 'Gene bank'
 'increase project': 'INCREASE project'
@@ -675,7 +681,7 @@
 #Z_01061_1
 'commitments and gross disbursements of official development assistance for poverty reduction': 'Commitments and gross disbursements of Official Development Assistance for poverty reduction'
 #Z_01062_1
-'government expenditure': 'Government expenditure'
+'government expenditure on selected essential services': 'Government expenditure on selected essential services'
 #Z_01063_1
 'government expenditure on social protection': 'Government expenditure on social protection'
 #Z_02011_1
@@ -981,7 +987,7 @@
 #Z_10051_7
 '(7) net open position in foreign exchange to capital': '(7) Net open position in foreign exchange to capital'
 #Z_10072_1
-'state of migration policies': 'State of migration policies'
+'state of migration policies': 'State of Migration Policies'
 #Z_10073_1
 'persons who died during migration': 'Persons who died during migration'
 #Z_10074_1
@@ -1017,9 +1023,7 @@
 #Z_11032_1
 'cities with a direct participation structure of civil society in urban planning and management that operate regularly and democratically': 'Cities with a direct participation structure of civil society in urban planning and management that operate regularly and democratically'
 #Z_11041_1
-'government expenditure on protection of biodiversity and landscape (cofog division 5.4)': 'Government expenditure on protection of biodiversity and landscape (COFOG division 5.4)'
-#Z_11041_2
-'government expenditure on cultural services (cofog division 8.2)': 'Government expenditure on cultural services (COFOG division 8.2)'
+'government expenditure on protection of biodiversity and landscape and cultural services': 'Government expenditure on protection of biodiversity and landscape and cultural services'
 #Z_11061_1
 'municipal solid waste regularly collected and treated': 'Municipal solid waste regularly collected and treated'
 #Z_11061_2
@@ -1095,9 +1099,7 @@
 #Z_14091_1
 'degree of recognition and protection of access rights for small-scale fisheries': 'Degree of recognition and protection of access rights for small-scale fisheries'
 #Z_14101_1
-'score for the implementation of unclos and ist two implementing agreements': 'Score for the implementation of UNCLOS and ist two implementing agreements'
-#Z_14101_2
-'score for the ratification of and accession to unclos and ist two implementing agreements': 'Score for the ratification of and accession to UNCLOS and ist two implementing agreements'
+'status of ratification, accession to and national implementation of the united nations convention on the law of the sea (unclos) and its implementing agreements': 'Status of ratification, accession to and national implementation of the United Nations Convention on the Law of the Sea (UNCLOS) and its implementing agreements'
 #Z_15011_1
 'forest area as a proportion of total land area': 'Forest area as a proportion of total land area'
 #Z_15012_1
@@ -1155,15 +1157,15 @@
 #Z_16012_1
 'conflict-related deaths': 'Conflict-related deaths'
 #Z_16014_1
-'feeling of (in)security of the population in its neighbourhood (after dark)': 'Feeling of (in)security of the population in its neighbourhood (after dark)'
+'feeling of (in)security of the population in its neighbourhood': 'Feeling of (in)security of the population in its neighbourhood'
 #Z_16014_2
-'population not living in an area with crime, violence or vandalism': 'Population not living in an area with crime, violence or vandalism'
-#Z_16014_3
-'feeling of (in)security of the population in its neighbourhood (during the day)': 'Feeling of (in)security of the population in its neighbourhood (during the day)'
+'population who do not consider crime, violence or vandalism in their neighbourhood to be a problem': 'Population who do not consider crime, violence or vandalism in their neighbourhood to be a problem'
 #Z_16021_1
 'children at acute risk of harm with signs of abuse': 'Children at acute risk of harm with signs of abuse'
 #Z_16022_1
 'victims of human trafficking': 'Victims of human trafficking'
+#Z_16031_1
+'reporting rate of physical, psychological and sexual violence': 'Reporting rate of physical, psychological and sexual violence'
 #Z_16032_1
 'unsentenced detainees': 'Unsentenced detainees'
 #Z_16033_1
@@ -1197,7 +1199,7 @@
 #Z_16101_1
 'verified cases of killing, kidnapping, enforced disappearance, arbitrary detention and torture of journalists and associated media personnel': 'Verified cases of killing, kidnapping, enforced disappearance, arbitrary detention and torture of journalists and associated media personnel'
 #Z_16102_1
-'total score from unesco survey on public access to information': 'Total Score from UNESCO Survey on Public Access to Information'
+'public access to information': 'Public Access to Information'
 #Z_16111_1
 'membership global alliance of national human rights institutions (ganhri), category a': 'Membership Global Alliance of National Human Rights Institutions (GANHRI), Category A'
 #Z_17011_1
@@ -1295,6 +1297,23 @@ age of victim: Age of victims
 '+++s': 'estimated data'
 '+++-': 'no figures or magnitude zero'
 '+++X': 'cell blocked for logical reasons'
+'migration policy area': 'Migration policy area'
+'typ of essential service': 'Typ of essential service'
+'b) atms of national payment service providers': 'b) ATMs of national payment service providers'
+'a) branches of payment service providers': 'a) Branches of payment service providers'
+'protection of biodiversity and landscape (cofog 5.4)': 'Protection of biodiversity and landscape (COFOG 5.4)'
+'cultural services (cofog 8.2)': 'Cultural services (COFOG 8.2)'
+'health': 'Health'
+'social protection': 'Social protection'
+'government expenditure': 'Government expenditure'
+'government expenditure on protection of biodiversity and landscape (cofog division 5.4)': 'Government expenditure on protection of biodiversity and landscape (COFOG division 5.4)'
+'government expenditure on cultural services (cofog division 8.2)': 'Government expenditure on cultural services (COFOG division 8.2)'
+'score for the implementation of unclos and ist two implementing agreements': 'Score for the implementation of UNCLOS and ist two implementing agreements'
+'score for the ratification of and accession to unclos and ist two implementing agreements': 'Score for the ratification of and accession to UNCLOS and ist two implementing agreements'
+'feeling of (in)security of the population in its neighbourhood (after dark)': 'Feeling of (in)security of the population in its neighbourhood (after dark)'
+'population not living in an area with crime, violence or vandalism': 'Population not living in an area with crime, violence or vandalism'
+'feeling of (in)security of the population in its neighbourhood (during the day)': 'Feeling of (in)security of the population in its neighbourhood (during the day)'
+'total score from unesco survey on public access to information': 'Total Score from UNESCO Survey on Public Access to Information'
 'mortality due to exposure to forces of nature': 'Mortality due to exposure to forces of nature'
 'mortality due to suicide': 'Mortality due to suicide'
 'births of young women': 'Births of young women'
@@ -1309,7 +1328,6 @@ age of victim: Age of victims
 'a) national legislation and policy relevant to ias': 'a) National legislation and policy relevant to IAS'
 'b) align the nbsap targets with aichi target 9 of the strategic plan for biodiversity': 'b) Align the NBSAP targets with Aichi Target 9 of the Strategic Plan for Biodiversity'
 'prevalence rate of physical, psychological and sexual violence': 'Prevalence rate of physical, psychological and sexual violence'
-'reporting rate of physical, psychological and sexual violence': 'Reporting rate of physical, psychological and sexual violence'
 '(2) contraception and family planning': '(2) Contraception and family planning'
 '(3) comprehensive sexuality education and information': '(3) Comprehensive sexuality education and information'
 'environmental protection and/or resource management sector': 'Environmental protection and/or resource management sector'
