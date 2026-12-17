@@ -100,7 +100,7 @@
 'land': 'Bundesland'
 'degree of feelings of insecurity': 'Grad des Unsicherheitsgefühls'
 'purpose': 'Förderbereich'
-'functions of government': 'Aufgabenbereich des Staates'
+'function of government': 'Aufgabenbereich des Staates'
 'proportion of household expenditures on health': 'Anteil der Haushaltsausgaben für Gesundheit'
 'income considered': 'Betrachtetes Einkommen'
 'sdg indicator': 'SDG-Indikator'
@@ -360,7 +360,7 @@
 'social security': 'Soziale Sicherung'
 'greater 10 %': 'Größer 10 %'
 'greater 25 %': 'Größer 25 %'
-'implementation': 'Umsetzung'
+'national implementation': 'Nationale Umsetzung'
 'equivalised disposable income (net income including social transfers)': 'Verfügbares Äquivalenzeinkommen (Nettoeinkommen inkl. Sozialtransfers)'
 'equivalised market income (gross income without social transfers)': 'Marktäquivalenzeinkommen (Bruttoeinkommen ohne Sozialtransfers)'
 '4.2.2 (5 years)': '4.2.2 (5 Jahre)'
@@ -429,7 +429,7 @@
 'minimum requirement level ii': 'Mindestniveau Stufe II'
 'annual values': 'Jährliche Werte'
 'moving four-year average': 'Gleitender Vierjahresdurchschnitt'
-'ratification and accession': 'Ratifizierung und Beitritt'
+'ratification/accession': 'Ratifizierung/Beitritt'
 'commercial company': 'Kommerzielles Unternehmen'
 'gene bank': 'Genbank'
 'increase project': 'INCREASE-Projekt'
@@ -900,6 +900,10 @@
 'domestic material consumption (dmc)': 'Inländische Materialverwendung (DMC)'
 #Z_08042_2
 'domestic material consumption per real gdp': 'Inländische Materialverwendung pro realem BIP'
+#Z_08051_1
+'average hourly earnings of employees': 'Durchschnittlicher Stundenverdienst von Beschäftigten'
+#Z_08051_2
+'unadjusted gender pay gap': 'Unbereinigter Gender Pay Gap'
 #Z_08052_1
 'unemployment rate': 'Erwerbslosenquote'
 #Z_08061_1
@@ -1156,6 +1160,8 @@
 'victims of intentional homicide': 'Opfer von vorsätzlicher Tötung'
 #Z_16012_1
 'conflict-related deaths': 'Konfliktbezogene Todesfälle'
+#Z_16013_1
+'prevalence rate of physical, psychological and sexual violence': 'Prävalenzrate von physischer, psychischer und sexueller Gewalt'
 #Z_16014_1
 'feeling of (in)security of the population in its neighbourhood': '(Un)Sicherheitsgefühl der Bevölkerung in ihrer Wohnumgebung'
 #Z_16014_2
@@ -1303,6 +1309,9 @@ age of victim: Alter der Opfer
 '+++s': 'geschätzte Zahl'
 '+++-': 'nichts vorhanden'
 '+++X': 'Tabellenfach gesperrt, weil Aussage nicht sinnvoll'
+'functions of government': 'Aufgabenbereich des Staates'
+'implementation': 'Umsetzung'
+'ratification and accession': 'Ratifizierung und Beitritt'
 'migration policy area': 'Migrationspolitischer Bereich'
 'typ of essential service': 'Art der Grundleistung'
 'b) atms of national payment service providers': 'b) Bankautomaten von inländischen Zahlungsdienstleistern'
@@ -1333,7 +1342,6 @@ age of victim: Alter der Opfer
 'sustainable fisheries to gdp': 'Nachhaltige Fischerei am BIP'
 'a) national legislation and policy relevant to ias': 'a) Nationale Strategien zur Bekämpfung oder Kontrolle IAS'
 'b) align the nbsap targets with aichi target 9 of the strategic plan for biodiversity': 'b) Angleichung der Ziele des NBSAP an das Aichi-Ziel 9 des NSB'
-'prevalence rate of physical, psychological and sexual violence': 'Prävalenzrate von physischer, psychischer und sexueller Gewalt'
 '(2) contraception and family planning': '2) Empfängnisverhütung und Familienplanung'
 '(3) comprehensive sexuality education and information': '3) Umfassende Sexualerziehung und Information'
 'environmental protection and/or resource management sector': 'Umweltschutz- und/oder Ressourcenmanagementbereich'
@@ -1493,7 +1501,6 @@ age of victim: Alter der Opfer
 'education (wz-code p)': 'Erziehung und Unterricht (WZ-Abschnitt P)'
 'level of water stress: share of withdrawal in renewable water resources': 'Nutzung der Wasserressourcen: Anteil der Entnahme an den erneuerbaren Wasserressourcen'
 'level of water stress: share of withdrawal in renewable water resources, excluding cooling water': 'Nutzung der Wasserressourcen: Anteil der Entnahme an den erneuerbaren Wasserressourcen (ohne Kühlwasser)'
-'average hourly earnings of employees': 'Durchschnittlicher Stundenverdienst von Beschäftigten'
 'gender pay gap': 'Verdienstabstand'
 '1) contracting party to the international treaty on pgrfa': '1) Vertragspartei des Internationalen Vertrags über PGRFA'
 '2) contracting party to the nagoya protocol': '2) Vertragspartei des Nagoya-Protokolls'

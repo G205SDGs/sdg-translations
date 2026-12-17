@@ -100,7 +100,7 @@
 'land': 'Land'
 'degree of feelings of insecurity': 'Degree of feelings of insecurity'
 'purpose': 'Purpose'
-'functions of government': 'Functions of government'
+'function of government': 'Function of government'
 'proportion of household expenditures on health': 'Proportion of household expenditures on health'
 'income considered': 'Income considered'
 'sdg indicator': 'SDG indicator'
@@ -360,7 +360,7 @@
 'social security': 'Social security'
 'greater 10 %': 'Greater 10 %'
 'greater 25 %': 'Greater 25 %'
-'implementation': 'Implementation'
+'national implementation': 'National implementation'
 'equivalised disposable income (net income including social transfers)': 'Equivalised disposable income (net income including social transfers)'
 'equivalised market income (gross income without social transfers)': 'Equivalised market income (gross income without social transfers)'
 '4.2.2 (5 years)': '4.2.2 (5 years)'
@@ -429,7 +429,7 @@
 'minimum requirement level ii': 'Minimum requirement level II'
 'annual values': 'Annual values'
 'moving four-year average': 'Moving four-year average'
-'ratification and accession': 'Ratification and accession'
+'ratification/accession': 'Ratification/accession'
 'commercial company': 'Commercial company'
 'gene bank': 'Gene bank'
 'increase project': 'INCREASE project'
@@ -900,6 +900,10 @@
 'domestic material consumption (dmc)': 'Domestic material consumption (DMC)'
 #Z_08042_2
 'domestic material consumption per real gdp': 'Domestic material consumption per real GDP'
+#Z_08051_1
+'average hourly earnings of employees': 'Average hourly earnings of employees'
+#Z_08051_2
+'unadjusted gender pay gap': 'Unadjusted Gender Pay Gap'
 #Z_08052_1
 'unemployment rate': 'Unemployment rate'
 #Z_08061_1
@@ -1156,6 +1160,8 @@
 'victims of intentional homicide': 'Victims of intentional homicide'
 #Z_16012_1
 'conflict-related deaths': 'Conflict-related deaths'
+#Z_16013_1
+'prevalence rate of physical, psychological and sexual violence': 'Prevalence rate of physical, psychological and sexual violence'
 #Z_16014_1
 'feeling of (in)security of the population in its neighbourhood': 'Feeling of (in)security of the population in its neighbourhood'
 #Z_16014_2
@@ -1297,6 +1303,9 @@ age of victim: Age of victims
 '+++s': 'estimated data'
 '+++-': 'no figures or magnitude zero'
 '+++X': 'cell blocked for logical reasons'
+'functions of government': 'Functions of government'
+'implementation': 'Implementation'
+'ratification and accession': 'Ratification and accession'
 'migration policy area': 'Migration policy area'
 'typ of essential service': 'Typ of essential service'
 'b) atms of national payment service providers': 'b) ATMs of national payment service providers'
@@ -1327,7 +1336,6 @@ age of victim: Age of victims
 'sustainable fisheries to gdp': 'Sustainable fisheries to GDP'
 'a) national legislation and policy relevant to ias': 'a) National legislation and policy relevant to IAS'
 'b) align the nbsap targets with aichi target 9 of the strategic plan for biodiversity': 'b) Align the NBSAP targets with Aichi Target 9 of the Strategic Plan for Biodiversity'
-'prevalence rate of physical, psychological and sexual violence': 'Prevalence rate of physical, psychological and sexual violence'
 '(2) contraception and family planning': '(2) Contraception and family planning'
 '(3) comprehensive sexuality education and information': '(3) Comprehensive sexuality education and information'
 'environmental protection and/or resource management sector': 'Environmental protection and/or resource management sector'
@@ -1487,7 +1495,6 @@ age of victim: Age of victims
 'education (wz-code p)': 'Education (WZ-code P)'
 'level of water stress: share of withdrawal in renewable water resources': 'Level of water stress: share of withdrawal in renewable water resources'
 'level of water stress: share of withdrawal in renewable water resources, excluding cooling water': 'Level of water stress: share of withdrawal in renewable water resources, excluding cooling water'
-'average hourly earnings of employees': 'Average hourly earnings of employees'
 'gender pay gap': 'Gender Pay Gap'
 '1) contracting party to the international treaty on pgrfa': '1) Contracting party to the International Treaty on PGRFA'
 '2) contracting party to the nagoya protocol': '2) Contracting party to the Nagoya Protocol'
